@@ -1,0 +1,193 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 8294 >>
+stream
+0.060 0.720 0.510 rg
+0.00 835.89 595.28 6.00 re f
+0.050 0.080 0.140 rg
+BT /F2 22 Tf 46.00 805.89 Td (Kishan Kumar) Tj ET
+0.020 0.470 0.340 rg
+BT /F2 10.5 Tf 46.00 789.89 Td (Backend Engineer - Node.js & NestJS | Open to Remote) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.6 Tf 46.00 774.89 Td (Kkishan1230@gmail.com  |  +91 7696359368  |  Open to Remote / Location-flexible) Tj ET
+0.280 0.330 0.410 rg
+BT /F1 8.6 Tf 46.00 762.89 Td (LinkedIn: linkedin.com/in/kkishan1230   |   GitHub: github.com/kkishan1230) Tj ET
+0.800 0.840 0.880 RG
+0.70 w 46.00 754.89 m 549.28 754.89 l S
+0.020 0.470 0.340 rg
+BT /F2 8.9 Tf 46.00 740.89 Td (PROFESSIONAL SUMMARY) Tj ET
+0.060 0.720 0.510 RG
+0.90 w 46.00 736.89 m 549.28 736.89 l S
+0.200 0.250 0.330 rg
+BT /F1 8.9 Tf 46.00 725.89 Td (Backend Engineer with 4+ years of experience building scalable web applications and APIs using Node.js, NestJS, TypeScript,) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.9 Tf 46.00 713.29 Td (PostgreSQL, and MongoDB \(MERN stack\). Experienced in optimizing database queries with TypeORM and Prisma,) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.9 Tf 46.00 700.69 Td (implementing scroll-based pagination, integrating Stripe payments and Twilio messaging, and hardening APIs with JWT) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.9 Tf 46.00 688.09 Td (rotation/revocation, RBAC, and Zod/DTO validation. Brings an earlier 3-year foundation in Mechanical Quality Assurance) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.9 Tf 46.00 675.49 Td (\(2018-2021\), translating precision, root-cause analysis, and defect prevention directly into reliable software engineering.) Tj ET
+0.020 0.470 0.340 rg
+BT /F2 8.9 Tf 46.00 652.89 Td (TECHNICAL SKILLS) Tj ET
+0.060 0.720 0.510 RG
+0.90 w 46.00 648.89 m 549.28 648.89 l S
+0.060 0.090 0.160 rg
+BT /F2 8.5 Tf 46.00 637.89 Td (Backend & Languages:) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.2 Tf 150.00 637.89 Td (Node.js, NestJS, Express.js, TypeScript, JavaScript, REST APIs) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 8.5 Tf 46.00 626.49 Td (Databases & ORMs:) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.2 Tf 150.00 626.49 Td (PostgreSQL, MongoDB, TypeORM, Prisma ORM, Mongoose, Query Builder Optimization, Cursor /) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.2 Tf 150.00 615.89 Td (Scroll-Based Pagination) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 8.5 Tf 46.00 604.49 Td (Auth & Web Security:) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.2 Tf 150.00 604.49 Td (JWT \(Refresh Token Rotation & Revocation\), RBAC, DTOs, Zod Schema Validation, Burp Suite \(HTTP request) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.2 Tf 150.00 593.89 Td (analysis\)) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 8.5 Tf 46.00 582.49 Td (Integrations:) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.2 Tf 150.00 582.49 Td (Stripe Payments \(incl. MCP integration in Google Antigravity IDE with NestJS\), Twilio \(Email & SMS - OTP,) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.2 Tf 150.00 571.89 Td (updates, promos\)) Tj ET
+0.060 0.090 0.160 rg
+BT /F2 8.5 Tf 46.00 560.49 Td (Frontend & Exposure:) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.2 Tf 150.00 560.49 Td (React.js, Git/GitHub, Redis & BullMQ \(training completed / foundational\), React Native \(basic / AI-assisted) Tj ET
+0.200 0.250 0.330 rg
+BT /F1 8.2 Tf 150.00 549.89 Td (prototyping\)) Tj ET
+0.020 0.470 0.340 rg
+BT /F2 8.9 Tf 46.00 528.49 Td (WORK EXPERIENCE) Tj ET
+0.060 0.720 0.510 RG
+0.90 w 46.00 524.49 m 549.28 524.49 l S
+0.050 0.080 0.140 rg
+BT /F2 9.7 Tf 46.00 513.49 Td (Software Development Engineer - CT Solutions Private Limited) Tj ET
+0.020 0.470 0.340 rg
+BT /F2 8.7 Tf 464.72 513.49 Td (Nov 2022 - Dec 2026) Tj ET
+0.060 0.720 0.510 rg
+48.00 502.49 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 500.49 Td (Developed and maintained backend services and RESTful APIs using Node.js, NestJS, Express.js, PostgreSQL, and MongoDB.) Tj ET
+0.060 0.720 0.510 rg
+48.00 490.79 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 488.79 Td (Reduced API latency and improved UI responsiveness by writing optimized database queries using Query Builder in TypeORM and) Tj ET
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 477.89 Td (Prisma ORM.) Tj ET
+0.060 0.720 0.510 rg
+48.00 468.19 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 466.19 Td (Implemented scroll-based \(cursor\) pagination to efficiently retrieve large datasets and improve overall application performance.) Tj ET
+0.060 0.720 0.510 rg
+48.00 456.49 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 454.49 Td (Built secure token-based authentication featuring JWT access and refresh token rotation with revocation, along with Role-Based) Tj ET
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 443.59 Td (Access Control \(RBAC\).) Tj ET
+0.060 0.720 0.510 rg
+48.00 433.89 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 431.89 Td (Enforced strict request and payload validation across endpoints using DTOs and Zod schemas.) Tj ET
+0.060 0.720 0.510 rg
+48.00 422.19 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 420.19 Td (Integrated Stripe payments into NestJS applications, utilizing MCP within Google Antigravity IDE to streamline the integration.) Tj ET
+0.060 0.720 0.510 rg
+48.00 410.49 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 408.49 Td (Integrated Twilio for both email and SMS workflows, supporting OTP/verification, event updates, and promotional communications.) Tj ET
+0.060 0.720 0.510 rg
+48.00 398.79 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 396.79 Td (Intercepted and analyzed HTTP requests with Burp Suite to inspect API behavior and strengthen web security posture.) Tj ET
+0.050 0.080 0.140 rg
+BT /F2 9.7 Tf 46.00 378.09 Td (Quality Assurance Engineer \(Mechanical\) - PD Steels) Tj ET
+0.020 0.470 0.340 rg
+BT /F2 8.7 Tf 500.56 378.09 Td (2018 - 2021) Tj ET
+0.060 0.720 0.510 rg
+48.00 367.09 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 365.09 Td (Conducted quality assurance inspections and verification for mechanical parts in a manufacturing environment.) Tj ET
+0.060 0.720 0.510 rg
+48.00 355.39 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 353.39 Td (Applied structured root-cause analysis, specification checks, and defect-prevention workflows, building a reliability mindset that) Tj ET
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 342.49 Td (underpins backend debugging and edge-case handling.) Tj ET
+0.020 0.470 0.340 rg
+BT /F2 8.9 Tf 46.00 320.79 Td (KEY PROJECTS) Tj ET
+0.060 0.720 0.510 RG
+0.90 w 46.00 316.79 m 549.28 316.79 l S
+0.050 0.080 0.140 rg
+BT /F2 9.4 Tf 46.00 305.79 Td (Popkittie & EZ-Gift - Collaborative Event & Contribution Backends) Tj ET
+0.020 0.470 0.340 rg
+BT /F1 8.1 Tf 46.00 294.29 Td (Stack: React.js, NestJS, PostgreSQL, JWT, Stripe, Twilio) Tj ET
+0.060 0.720 0.510 rg
+48.00 284.09 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 282.09 Td (Engineered the backend for collaborative event platforms enabling users to create events \(such as birthdays\), share them with) Tj ET
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 271.19 Td (groups, collect contributions, and share memories.) Tj ET
+0.060 0.720 0.510 rg
+48.00 261.49 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 259.49 Td (Implemented JWT-based user authentication, Stripe payment flows, and Twilio email/SMS messaging for OTP verification,) Tj ET
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 248.59 Td (updates, and promotional alerts.) Tj ET
+0.050 0.080 0.140 rg
+BT /F2 9.4 Tf 46.00 230.89 Td (ClickLikeMe - Side Project \(Prototype\)) Tj ET
+0.020 0.470 0.340 rg
+BT /F1 8.1 Tf 46.00 219.39 Td (Stack: React Native, AI-Assisted Development) Tj ET
+0.060 0.720 0.510 rg
+48.00 209.19 2.50 2.50 re f
+0.160 0.210 0.290 rg
+BT /F1 8.35 Tf 58.00 207.19 Td (Built a mobile application prototype using React Native and AI-assisted development workflows.) Tj ET
+0.020 0.470 0.340 rg
+BT /F2 8.9 Tf 46.00 185.49 Td (EDUCATION) Tj ET
+0.060 0.720 0.510 RG
+0.90 w 46.00 181.49 m 549.28 181.49 l S
+0.050 0.080 0.140 rg
+BT /F2 9.7 Tf 46.00 170.49 Td (B.Tech in Mechanical Engineering - Punjab Technical University) Tj ET
+0.020 0.470 0.340 rg
+BT /F2 8.7 Tf 500.56 170.49 Td (2014 - 2018) Tj ET
+0.850 0.880 0.920 RG
+0.50 w 46.00 34.00 m 549.28 34.00 l S
+0.450 0.510 0.590 rg
+BT /F1 7.6 Tf 46.00 22.00 Td (Kishan Kumar - Verified CV Summary) Tj ET
+0.450 0.510 0.590 rg
+BT /F1 7.6 Tf 495.78 22.00 Td (Open to Remote) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+8802
+%%EOF
