@@ -21,13 +21,15 @@ export function Footer() {
             <Mail className="h-3.5 w-3.5" aria-hidden="true" />
             <span>{candidate.email}</span>
           </a>
-          <a
-            href={`tel:${candidate.phone.replace(/\s+/g, '')}`}
-            className="inline-flex items-center gap-1.5 transition-colors hover:text-emerald-300"
-          >
-            <Phone className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{candidate.phone}</span>
-          </a>
+          {candidate.phone && (
+            <a
+              href={`tel:${candidate.phone.replace(/\s+/g, '')}`}
+              className="inline-flex items-center gap-1.5 transition-colors hover:text-emerald-300"
+            >
+              <Phone className="h-3.5 w-3.5" aria-hidden="true" />
+              <span>{candidate.phone}</span>
+            </a>
+          )}
           <a
             href={candidate.gitHub}
             target="_blank"

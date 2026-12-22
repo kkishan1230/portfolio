@@ -101,7 +101,7 @@ export const candidate = {
   location: 'Open to Remote / Location-flexible',
   locationNote: 'No specific city restriction',
   email: 'Kkishan1230@gmail.com',
-  phone: '+91 7696359368',
+  phone: '' as string,
   linkedIn: 'https://www.linkedin.com/in/kkishan1230',
   gitHub: 'https://github.com/kkishan1230',
   cvPath: '/cv/kishan_kumar_cv.pdf',

@@ -228,7 +228,9 @@ export function Home() {
                   <Phone className="h-3.5 w-3.5" aria-hidden="true" />
                   <span>Direct</span>
                 </dt>
-                <dd className="text-right font-mono text-xs text-slate-100">{candidate.phone}</dd>
+                <dd className="text-right font-mono text-xs text-slate-100">
+                  {candidate.phone || '\u00A0'}
+                </dd>
               </div>
             </dl>
 
